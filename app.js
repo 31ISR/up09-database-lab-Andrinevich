@@ -1,6 +1,6 @@
 const express = require("express")
-const coursesRouter = require("./routes/courses")
-const lessonsRouter = require("./routes/lessons")
+const brandsRouter = require("./routes/brands")
+const carsRouter = require("./routes/cars")
 const reviewsRouter = require("./routes/reviews")
 
 const app = express()
@@ -23,8 +23,8 @@ app.get("/api", (req, res) => {
     res.json({ message: "Service is healthy" })
 })
 
-app.use("/api/courses", coursesRouter)
-app.use("/api/lessons", lessonsRouter)
+app.use("/api/brands", brandsRouter)
+app.use("/api/cars", carsRouter)
 app.use("/api/reviews", reviewsRouter)
 
 app.use((req, res) => {
@@ -32,7 +32,7 @@ app.use((req, res) => {
 })
 
 app.use((err, req, res, next) => {
-    // Битый JSON в теле запроса — это ошибка клиента, а не сервера
+    
     if (err.type === "entity.parse.failed") {
         return res.status(400).json({ error: "Некорректный JSON в теле запроса" })
     }

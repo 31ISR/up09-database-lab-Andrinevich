@@ -1,20 +1,20 @@
-# up09-database — Андриневич
+# up09-database — Андруневич
 
 REST API на Express + SQLite (better-sqlite3).
 
-Предметная область: онлайн-курсы. Схема 1 (цепочка):
+Предметная область: автомобили. Схема 1 (цепочка):
 
 ```
-courses → lessons → reviews
+brands → cars → reviews
 ```
 
 | Таблица | Поля |
 |---|---|
-| courses | id, title, created_at |
-| lessons | id, course_id, title, done (0/1), created_at |
-| reviews | id, lesson_id, title, rating (1–5), created_at |
+| brands (марки) | id, title, created_at |
+| cars (машины) | id, brand_id, title, in_stock (0/1 — в наличии), created_at |
+| reviews (отзывы) | id, car_id, title, rating (1–5), created_at |
 
-Внешние ключи объявлены с `ON DELETE CASCADE`: удаление курса удаляет его уроки и отзывы, удаление урока — его отзывы.
+Внешние ключи объявлены с `ON DELETE CASCADE`: удаление марки удаляет её машины и отзывы на них, удаление машины — её отзывы.
 
 ## Запуск
 
@@ -27,8 +27,8 @@ npm run dev
 ## Эндпоинты
 
 - `GET /api` — проверка сервиса
-- `GET|POST /api/courses`, `GET|PATCH|DELETE /api/courses/:id`
-- `GET|POST /api/lessons`, `GET|PATCH|DELETE /api/lessons/:id`
+- `GET|POST /api/brands`, `GET|PATCH|DELETE /api/brands/:id`
+- `GET|POST /api/cars`, `GET|PATCH|DELETE /api/cars/:id`
 - `GET|POST /api/reviews`, `GET|PATCH|DELETE /api/reviews/:id`
 
 Коллекция запросов — в папке `bruno-collection-andrinevich` (окружение `local`).
