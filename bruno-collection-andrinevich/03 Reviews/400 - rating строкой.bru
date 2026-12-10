@@ -1,0 +1,19 @@
+meta {
+  name: 400 - rating строкой
+  type: http
+  seq: 30
+}
+
+post {
+  url: {{baseUrl}}/api/reviews
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "lesson_id": 1,
+    "title": "Отзыв",
+    "rating": "5"
+  }
+}

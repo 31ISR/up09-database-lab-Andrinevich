@@ -1,0 +1,18 @@
+meta {
+  name: Создать урок - Установка Node.js
+  type: http
+  seq: 13
+}
+
+post {
+  url: {{baseUrl}}/api/lessons
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "course_id": 1,
+    "title": "Установка Node.js"
+  }
+}

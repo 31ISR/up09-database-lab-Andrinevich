@@ -1,0 +1,17 @@
+meta {
+  name: Обновить рейтинг
+  type: http
+  seq: 28
+}
+
+patch {
+  url: {{baseUrl}}/api/reviews/2
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "rating": 4
+  }
+}

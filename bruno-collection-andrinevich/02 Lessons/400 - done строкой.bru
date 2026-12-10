@@ -1,0 +1,17 @@
+meta {
+  name: 400 - done строкой
+  type: http
+  seq: 20
+}
+
+patch {
+  url: {{baseUrl}}/api/lessons/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "done": "true"
+  }
+}

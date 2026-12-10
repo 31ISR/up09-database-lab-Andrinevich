@@ -1,0 +1,17 @@
+meta {
+  name: Создать курс - SQLite для начинающих
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{baseUrl}}/api/courses
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "title": "SQLite для начинающих"
+  }
+}

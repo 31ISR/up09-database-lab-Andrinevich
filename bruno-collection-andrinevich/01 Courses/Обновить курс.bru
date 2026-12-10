@@ -1,0 +1,17 @@
+meta {
+  name: Обновить курс
+  type: http
+  seq: 7
+}
+
+patch {
+  url: {{baseUrl}}/api/courses/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "title": "Основы Node.js (обновлено)"
+  }
+}

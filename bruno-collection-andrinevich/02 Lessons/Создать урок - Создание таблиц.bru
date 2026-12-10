@@ -1,0 +1,18 @@
+meta {
+  name: Создать урок - Создание таблиц
+  type: http
+  seq: 15
+}
+
+post {
+  url: {{baseUrl}}/api/lessons
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "course_id": 2,
+    "title": "Создание таблиц"
+  }
+}

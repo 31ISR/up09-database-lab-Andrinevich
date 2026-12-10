@@ -1,0 +1,17 @@
+meta {
+  name: 400 - пустой title
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{baseUrl}}/api/courses
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "title": "   "
+  }
+}

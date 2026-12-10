@@ -1,0 +1,17 @@
+meta {
+  name: Создать курс - REST API на Express
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseUrl}}/api/courses
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "title": "REST API на Express"
+  }
+}

@@ -1,0 +1,19 @@
+meta {
+  name: 404 - урок не найден
+  type: http
+  seq: 32
+}
+
+post {
+  url: {{baseUrl}}/api/reviews
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "lesson_id": 999,
+    "title": "Отзыв",
+    "rating": 5
+  }
+}

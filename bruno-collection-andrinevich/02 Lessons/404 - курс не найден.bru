@@ -1,0 +1,18 @@
+meta {
+  name: 404 - курс не найден
+  type: http
+  seq: 22
+}
+
+post {
+  url: {{baseUrl}}/api/lessons
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "course_id": 999,
+    "title": "Урок"
+  }
+}
