@@ -1,0 +1,19 @@
+meta {
+  name: Создать отзыв - Отличный разбор
+  type: http
+  seq: 26
+}
+
+post {
+  url: {{baseUrl}}/api/reviews
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "lesson_id": 3,
+    "title": "Отличный разбор",
+    "rating": 4
+  }
+}

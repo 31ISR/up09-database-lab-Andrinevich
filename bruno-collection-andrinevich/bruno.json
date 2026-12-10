@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "up09-database-andrinevich",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

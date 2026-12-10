@@ -1,0 +1,17 @@
+meta {
+  name: Обновить title урока
+  type: http
+  seq: 19
+}
+
+patch {
+  url: {{baseUrl}}/api/lessons/2
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "title": "Модули CommonJS и ESM"
+  }
+}

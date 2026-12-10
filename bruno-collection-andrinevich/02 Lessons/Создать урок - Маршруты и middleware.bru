@@ -1,0 +1,18 @@
+meta {
+  name: Создать урок - Маршруты и middleware
+  type: http
+  seq: 16
+}
+
+post {
+  url: {{baseUrl}}/api/lessons
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "course_id": 3,
+    "title": "Маршруты и middleware"
+  }
+}

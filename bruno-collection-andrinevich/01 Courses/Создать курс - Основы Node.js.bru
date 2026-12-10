@@ -1,0 +1,17 @@
+meta {
+  name: Создать курс - Основы Node.js
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/api/courses
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "title": "Основы Node.js"
+  }
+}

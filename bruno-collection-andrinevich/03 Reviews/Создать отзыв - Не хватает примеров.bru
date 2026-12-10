@@ -1,0 +1,19 @@
+meta {
+  name: Создать отзыв - Не хватает примеров
+  type: http
+  seq: 25
+}
+
+post {
+  url: {{baseUrl}}/api/reviews
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "lesson_id": 2,
+    "title": "Не хватает примеров",
+    "rating": 3
+  }
+}

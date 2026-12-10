@@ -1,0 +1,17 @@
+meta {
+  name: Отметить урок пройденным
+  type: http
+  seq: 18
+}
+
+patch {
+  url: {{baseUrl}}/api/lessons/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "done": true
+  }
+}
